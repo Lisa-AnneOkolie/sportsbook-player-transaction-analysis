@@ -83,6 +83,21 @@ All datasets are fictional and were created for educational and portfolio purpos
 - Customer-level calculations
 - Business insights and recommendations
 
+## Data Visualisations
+
+### Customer Distribution by State
+![Customer Distribution](images/customer_distribution_by_state.png)
+
+### Successful Deposits by Payment Method
+![Successful Deposits](images/successful_deposits_by_payment_method.png)
+
+### Betting Activity by Sport
+![Betting Activity by Sport](images/betting_activity_by_sport.png)
+
+### Monthly Betting Activity
+![Monthly Betting Activity](images/monthly_betting_activity.png)
+
+
 ## Project Report
 
 Read the full analysis, findings, limitations and recommendations here:

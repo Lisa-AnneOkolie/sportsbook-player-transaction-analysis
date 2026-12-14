@@ -37,14 +37,17 @@ All datasets are fictional and were created for educational and portfolio purpos
 
 ## Project Structure
 
-```text
+sportsbook-player-transaction-analysis/
+│
 ├── data/
+│   ├── README.md
 │   ├── customers.csv
 │   ├── deposits.csv
 │   ├── bets.csv
 │   └── payouts.csv
 │
 ├── sql/
+│   ├── README.md
 │   ├── 01_customer_analysis.sql
 │   ├── 02_deposit_analysis.sql
 │   ├── 03_betting_analysis.sql
@@ -53,10 +56,17 @@ All datasets are fictional and were created for educational and portfolio purpos
 │   └── 06_overall_performance.sql
 │
 ├── reports/
+│   ├── README.md
 │   └── project_report.md
 │
-└── images/
-```
+├── images/
+│   ├── README.md
+│   ├── customer_distribution_by_state.png
+│   ├── successful_deposits_by_payment_method.png
+│   ├── betting_activity_by_sport.png
+│   └── monthly_betting_activity.png
+│
+└── README.md
 
 ## Key Findings
 
@@ -86,16 +96,16 @@ All datasets are fictional and were created for educational and portfolio purpos
 ## Data Visualisations
 
 ### Customer Distribution by State
-![Customer Distribution](images/customer_distribution_by_state.png)
+![Customer Distribution](images/customer_distribution_by_state.png.png)
 
 ### Successful Deposits by Payment Method
-![Successful Deposits](images/successful_deposits_by_payment_method.png)
+![Successful Deposits](images/successful_deposits_by_payment_method.png.png)
 
 ### Betting Activity by Sport
-![Betting Activity by Sport](images/betting_activity_by_sport.png)
+![Betting Activity by Sport](images/betting_activity_by_sport.png.png)
 
 ### Monthly Betting Activity
-![Monthly Betting Activity](images/monthly_betting_activity.png)
+![Monthly Betting Activity](images/monthly_betting_activity.png.png)
 
 
 ## Project Report

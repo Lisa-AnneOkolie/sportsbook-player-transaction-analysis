@@ -46,6 +46,30 @@ The project uses four fictional datasets:
 
 The tables are connected through customer IDs and bet IDs to support relational analysis.
 
+### Database Setup and Implementation
+
+The database was created and managed using PostgreSQL 16 and pgAdmin 4.
+
+The implementation process involved:
+
+1. Creating the `sportsbook_analysis` database.
+2. Creating four relational tables using SQL `CREATE TABLE` statements.
+3. Importing the corresponding CSV datasets into each table.
+4. Verifying successful imports and record counts.
+5. Executing 25 SQL queries to investigate business questions.
+6. Using the query results to identify trends, patterns and business insights.
+
+### Database Verification
+
+| Table | Records |
+|---|---:|
+| Customers | 300 |
+| Deposits | 1,098 |
+| Bets | 3,000 |
+| Payouts | 2,397 |
+
+The database creation script is available in [`sql/00_create_tables.sql`](sql/00_create_tables.sql).
+
 ## Project Structure
 
 ```text

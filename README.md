@@ -70,6 +70,24 @@ The implementation process involved:
 
 The database creation script is available in [`sql/00_create_tables.sql`](sql/00_create_tables.sql).
 
+### Database Screenshots
+
+**1. PostgreSQL Database in pgAdmin 4**
+
+![Sportsbook Database](images/pgadmin_database.png)
+
+**2. Database Tables**
+
+![Database Tables](images/pgadmin_tables.png)
+
+**3. Data Import and Record Verification**
+
+![Data Verification](images/pgadmin_data_verification.png)
+
+**4. SQL Query Execution and Results**
+
+![SQL Query Results](images/pgadmin_sql_query.png)
+
 ## Project Structure
 
 ```text

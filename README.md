@@ -246,6 +246,6 @@ By analysing customer information, deposits, betting activity and payouts, the p
 
 **Lisa-Anne Okolie**
 
-Aspiring Data Analyst | SQL | PostgreSQL | Data Visualisation
+Data Analyst | SQL | PostgreSQL | Data Visualisation
 
 [GitHub Repository](https://github.com/Lisa-AnneOkolie/sportsbook-player-transaction-analysis)
